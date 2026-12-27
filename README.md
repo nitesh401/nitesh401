@@ -47,8 +47,15 @@ Hi, I'm **Nitesh Rawal**. I'm a backend engineer specializing in Java and Spring
 
 ## `~/` toolbox
 
-<img src="https://skillicons.dev/icons?i=java,spring,kafka,postgres,mongodb,docker,kubernetes,azure,react,graphql,git,github&perline=11" alt="tech stack">
-
+<img src="https://skillicons.dev/icons?i=java,spring,maven,gradle,kafka,postgres,mongodb,docker,kubernetes,typescript,react,graphql,git,github&perline=11" alt="tech stack">
+<br><br>
+<img src="https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge" alt="gRPC">
+<img src="https://img.shields.io/badge/REST-005571?style=for-the-badge" alt="REST">
+<img src="https://img.shields.io/badge/Blaze-FF5722?style=for-the-badge" alt="Blaze">
+<img src="https://img.shields.io/badge/Oracle_DB-F80000?style=for-the-badge" alt="Oracle DB">
+<img src="https://img.shields.io/badge/AWS_SQS-FF4F8B?style=for-the-badge" alt="AWS SQS">
+<img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge" alt="AWS S3">
+<img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge" alt="Azure DevOps">
 </div>
 
 ---
